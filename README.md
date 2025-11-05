@@ -12,8 +12,6 @@ https://michaelmachu.eu/data/pdf/bia/Exercise8.pdf
   - Detailní komentáře a vysvětlení každé části algoritmu
   - Vizualizace počáteční a optimalizované trasy
   - Graf konvergence algoritmu
-  - Analýza feromonové matice
-
 ## Jak spustit notebook
 
 ```powershell
@@ -78,7 +76,6 @@ Notebook obsahuje:
 1. **Počáteční trasa** (červená) - nejhorší náhodné řešení
 2. **Optimalizovaná trasa** (zelená) - nejlepší řešení nalezené ACO
 3. **Graf konvergence** - průběh nejlepší vzdálenosti v čase
-4. **Heatmapa feromonové matice** - vizualizace feromonů na hranách
 
 ## Poznámky
 
